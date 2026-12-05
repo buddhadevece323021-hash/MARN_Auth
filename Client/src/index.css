@@ -1,0 +1,33 @@
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+   -webkit-box-shadow: 0 0 0px 1000px transparent inset;
+   -webkit-text-fill-color: white;
+   transition: background-color 5000s ease-in-out 0s;
+}
+
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+* {
+   font-family: "Outfit", sans-serif;
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.5s ease-out both;
+}
+body::-webkit-scrollbar,
+::-webkit-scrollbar {
+  display: none;
+}
